@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ERP Plus Dashboard</title>
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+            <i class="fas fa-cube"></i>
+            <span>ERP Plus</span>
+        </div>
+
+        <ul>
+            <li class="active"><i class="fas fa-home"></i> Dashboard</li>
+            <li><i class="fas fa-calculator"></i> Accounting</li>
+            <li><i class="fas fa-box"></i> Inventory</li>
+            <li><i class="fas fa-chart-line"></i> Sales</li>
+            <li><i class="fas fa-users"></i> Human Resource</li>
+            <li><i class="fas fa-truck"></i> Transport</li>
+            <li><i class="fas fa-user-circle"></i> Profile</li>
+            <li><i class="fas fa-cog"></i> Settings</li>
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+
+        <!-- Top Navbar -->
+
+        <header class="topbar">
+
+            <div class="search-box">
+                <input type="text" placeholder="Search anything...">
+            </div>
+
+            <div class="top-actions">
+                <button>+ New Entry</button>
+
+                <i class="fas fa-bell"></i>
+
+                <img src="https://i.pravatar.cc/40" alt="">
+            </div>
+
+        </header>
+
+        <!-- Page Title -->
+
+        <div class="page-title">
+            <h1>ERP Plus Business Overview</h1>
+        </div>
+
+        <!-- Cards -->
+
+        <section class="stats-grid">
+
+            <div class="card">
+                <h3>Total Revenue</h3>
+                <h2>₹ 60,12,147</h2>
+                <span class="success">▲ 15%</span>
+            </div>
+
+            <div class="card">
+                <h3>Total Sales</h3>
+                <h2>₹ 25,40,000</h2>
+                <span class="success">▲ 12%</span>
+            </div>
+
+            <div class="card">
+                <h3>Inventory Value</h3>
+                <h2>₹ 18,70,000</h2>
+                <span class="success">▲ 8%</span>
+            </div>
+
+            <div class="card">
+                <h3>Employees</h3>
+                <h2>124</h2>
+                <span class="success">▲ 5%</span>
+            </div>
+
+        </section>
+
+        <!-- Main Row -->
+
+        <section class="content-grid">
+
+            <div class="chart-card">
+
+                <div class="card-header">
+                    <h3>Revenue Performance</h3>
+                    <select>
+                        <option>This Year</option>
+                    </select>
+                </div>
+
+                <div class="chart">
+                    <div class="line"></div>
+                </div>
+
+            </div>
+
+            <div class="indicator-card">
+
+                <h3>Performance Indicators</h3>
+
+                <ul>
+                    <li>Monthly Revenue <strong>₹74K</strong></li>
+                    <li>Revenue Per Employee <strong>₹25K</strong></li>
+                    <li>Low Stock Items <strong>47</strong></li>
+                    <li>Pending Deliveries <strong>9</strong></li>
+                    <li>Sales Outstanding <strong>12 Days</strong></li>
+                    <li>Inventory Turnover <strong>6</strong></li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <!-- Summary Cards -->
+
+        <section class="summary-grid">
+
+            <div class="summary-card">
+
+                <h3>Receivable Summary</h3>
+
+                <h2>₹ 2,50,000</h2>
+
+                <div class="progress">
+                    <div class="blue"></div>
+                    <div class="orange"></div>
+                </div>
+
+                <p>
+                    Current: ₹1,57,500 |
+                    Overdue: ₹92,500
+                </p>
+
+            </div>
+
+            <div class="summary-card">
+
+                <h3>Payable Summary</h3>
+
+                <h2>₹ 18,80,000</h2>
+
+                <div class="progress">
+                    <div class="blue"></div>
+                    <div class="orange"></div>
+                    <div class="yellow"></div>
+                </div>
+
+                <p>
+                    Bills ₹6.5L |
+                    Advance ₹2.3L |
+                    Payroll ₹10L
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
